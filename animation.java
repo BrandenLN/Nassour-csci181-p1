@@ -9,9 +9,9 @@ window.addEventListener("scroll", function() {
 /* order hover cycle */
 
 const donuts = [
-    { img: "images/Blueberry_old_fashion.jpg", desc: "Blueberry Old Fashion" },
-    { img: "images/O.G._vanilla.jpg", desc: "O.G. Vanila" },
-    { img: "images/Motherload.jpg", desc: "Motherload" }
+    { img: "./images/Blueberry_old_fashion.jpg", desc: "Blueberry Old Fashion" },
+    { img: "./images/O.G._vanilla.jpg", desc: "O.G. Vanila" },
+    { img: "./images/Motherload.jpg", desc: "Motherload" }
 ];
 
 let donutIndex = -1;
@@ -39,7 +39,7 @@ orderBtn.addEventListener("mouseleave", () => {
 
 /* slider rotation */
 
-const slides = ["images/donut_stack.jpg", "images/wall_mural.jpg", "images/donut_case.jpg"];
+const slides = ["./images/donut_stack.jpg", "./images/wall_mural.jpg", "./images/donut_case.jpg"];
 let slideIndex = 0;
 
 const slideImage = document.getElementById("slideImage");
