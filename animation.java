@@ -39,7 +39,7 @@ orderBtn.addEventListener("mouseleave", () => {
 
 /* slider rotation */
 
-const slides = ["../images/donut_stack.jpg", "../images/wall_mural.jpg", "../images/donut_case.jpg"];
+const slides = ["images/donut_stack.jpg", "images/wall_mural.jpg", "images/donut_case.jpg"];
 let slideIndex = 0;
 
 const slideImage = document.getElementById("slideImage");
